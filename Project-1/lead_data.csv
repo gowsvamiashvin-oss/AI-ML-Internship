@@ -1,0 +1,11 @@
+budget_tier,service_category,company_size,message,inquiry_source,message_length
+High,Web Development,Large,Need an ecommerce website for my business,Website,41
+Medium,App Development,Medium,Want to develop a mobile application,Referral,36
+Low,Digital Marketing,Small,Need social media marketing,Social Media,27
+High,Web Development,Medium,Looking for a professional business website,Website,43
+Medium,App Development,Large,Need an app for online shopping,Referral,31
+Low,Digital Marketing,Small,Interested in digital marketing,Social Media,31
+High,Web Development,Large,Need a complete ecommerce solution,Website,34
+Medium,Digital Marketing,Small,Want to promote my company online,Social Media,33
+Low,App Development,Medium,Need a simple mobile application,Referral,32
+High,Web Development,Large,Looking for website development services,Website,40

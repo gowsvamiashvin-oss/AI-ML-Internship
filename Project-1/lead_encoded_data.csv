@@ -1,0 +1,11 @@
+message,message_length,budget_tier_High,budget_tier_Low,budget_tier_Medium,service_category_App Development,service_category_Digital Marketing,service_category_Web Development,company_size_Large,company_size_Medium,company_size_Small,inquiry_source_Referral,inquiry_source_Social Media,inquiry_source_Website
+Need an ecommerce website for my business,41,1,0,0,0,0,1,1,0,0,0,0,1
+Want to develop a mobile application,36,0,0,1,1,0,0,0,1,0,1,0,0
+Need social media marketing,27,0,1,0,0,1,0,0,0,1,0,1,0
+Looking for a professional business website,43,1,0,0,0,0,1,0,1,0,0,0,1
+Need an app for online shopping,31,0,0,1,1,0,0,1,0,0,1,0,0
+Interested in digital marketing,31,0,1,0,0,1,0,0,0,1,0,1,0
+Need a complete ecommerce solution,34,1,0,0,0,0,1,1,0,0,0,0,1
+Want to promote my company online,33,0,0,1,0,1,0,0,0,1,0,1,0
+Need a simple mobile application,32,0,1,0,1,0,0,0,1,0,1,0,0
+Looking for website development services,40,1,0,0,0,0,1,1,0,0,0,0,1
